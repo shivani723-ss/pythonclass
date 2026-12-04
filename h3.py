@@ -1,0 +1,14 @@
+a=10
+print(type(a))
+b=10.5
+print(type(b))
+c="hello"
+print(type(c))
+d=5+2j
+print(type(d))
+e=12
+f=34
+print(a<b)
+print(type(a<b))
+g=None
+print(type(g))
