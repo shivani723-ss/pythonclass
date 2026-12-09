@@ -1,0 +1,4 @@
+print("REVERSE A LIST USING SLICING")
+n=[10,20,30,40,50]
+print(n[::-1])
+
